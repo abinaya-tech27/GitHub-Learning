@@ -1,3 +1,5 @@
 print("Hello, GitHub!")
 print("I am learning Git and GitHub.")
 print("This is my first project.")
+print("Today is Day 3 of my GitHub journey.")
+print("I am learning how to track changes.")
